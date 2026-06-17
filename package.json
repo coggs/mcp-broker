@@ -1,0 +1,22 @@
+{
+  "name": "mcp-broker",
+  "version": "0.1.0",
+  "description": "Local-first MCP broker with catalogue-based tool routing",
+  "type": "module",
+  "bin": {
+    "mcp-broker": "./dist/cli.js",
+    "mcp-broker-stdio": "./dist/stdio-shim.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/cli.js daemon"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
